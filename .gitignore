@@ -1,0 +1,15 @@
+# Personal documents never leave this machine through git
+real_docs/*
+!real_docs/README.md
+!real_docs/labels_template.json
+
+# Generated data and run outputs
+golden/cases/
+results/
+evaluation/*_judged.csv
+
+# Environment and secrets
+.venv/
+.env
+__pycache__/
+.pytest_cache/
