@@ -29,24 +29,6 @@ real_docs/                 your own documents (git-ignored); see real_docs/READM
 tests/                     13 offline tests
 ```
 
-## Setup on the Surface Pro 6 (Windows, PowerShell)
-
-```powershell
-# one time
-Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
-cd C:\dev\underwriting-eval
-py -m venv .venv
-.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-
-# check everything works offline (no key needed)
-py -m golden.generate --cases 20 --clean
-py -m pytest -q
-py -m evaluation.run_eval --client fake
-```
-
-Expected: `13 passed`, and a report in `results\<timestamp>_fake\report.md`.
-
 ## Running with real Claude
 
 ```powershell
